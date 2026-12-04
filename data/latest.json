@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T16:01:47.846791+00:00",
+  "generatedAt": "2026-12-04T23:07:49.487196+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-South: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
+  "lastError": "IT-Centre-South: HTTP Error 429: Too Many Requests; IT-South: HTTP Error 429: Too Many Requests; IT-Calabria: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
@@ -591,7 +591,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-04T16:01:49.391265+00:00"
+      "fetchedAt": "2026-12-04T23:07:50.610000+00:00"
     },
     "IT-Centre-North": {
       "label": "Zona Centro-Nord",
@@ -1180,7 +1180,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-04T16:01:50.007538+00:00"
+      "fetchedAt": "2026-12-04T23:07:51.337694+00:00"
     },
     "IT-Centre-South": {
       "label": "Zona Centro-Sud",
@@ -3344,7 +3344,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-04T16:01:52.315418+00:00"
+      "fetchedAt": "2026-12-04T23:07:54.406610+00:00"
     },
     "IT-Sardinia": {
       "label": "Zona Sardegna",
