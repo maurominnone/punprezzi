@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T05:42:50.354858+00:00",
+  "generatedAt": "2026-12-17T11:56:02.124092+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-Sardinia: HTTP Error 429: Too Many Requests",
+  "lastError": "IT-South: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
@@ -399,7 +399,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-17T05:42:54.568032+00:00"
+      "fetchedAt": "2026-12-17T11:56:06.037451+00:00"
     },
     "IT-Centre-North": {
       "label": "Zona Centro-Nord",
@@ -796,7 +796,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-17T05:42:54.968930+00:00"
+      "fetchedAt": "2026-12-17T11:56:06.483685+00:00"
     },
     "IT-Centre-South": {
       "label": "Zona Centro-Sud",
@@ -1193,7 +1193,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-17T05:42:55.378119+00:00"
+      "fetchedAt": "2026-12-17T11:56:06.920927+00:00"
     },
     "IT-South": {
       "label": "Zona Sud",
@@ -1987,7 +1987,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-17T05:42:56.256922+00:00"
+      "fetchedAt": "2026-12-17T11:56:07.814014+00:00"
     },
     "IT-Sicily": {
       "label": "Zona Sicilia",
@@ -2384,7 +2384,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-17T05:42:56.645114+00:00"
+      "fetchedAt": "2026-12-17T11:56:08.270896+00:00"
     },
     "IT-Sardinia": {
       "label": "Zona Sardegna",
