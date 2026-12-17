@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:56:02.124092+00:00",
+  "generatedAt": "2026-12-17T17:39:35.559428+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-South: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
+  "lastError": "IT-North: HTTP Error 503: Service Unavailable; IT-Centre-North: HTTP Error 503: Service Unavailable; IT-Centre-South: HTTP Error 503: Service Unavailable; IT-South: HTTP Error 503: Service Unavailable; IT-Calabria: HTTP Error 503: Service Unavailable; IT-Sicily: HTTP Error 503: Service Unavailable; IT-Sardinia: HTTP Error 503: Service Unavailable",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
