@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T19:30:11.366036+00:00",
+  "generatedAt": "2026-12-19T22:29:22.106114+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-Calabria: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
+  "lastError": "IT-Sicily: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
@@ -591,7 +591,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-19T19:30:12.403951+00:00"
+      "fetchedAt": "2026-12-19T22:29:22.605365+00:00"
     },
     "IT-Centre-North": {
       "label": "Zona Centro-Nord",
@@ -1180,7 +1180,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-19T19:30:12.777603+00:00"
+      "fetchedAt": "2026-12-19T22:29:22.916345+00:00"
     },
     "IT-Centre-South": {
       "label": "Zona Centro-Sud",
@@ -1769,7 +1769,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-19T19:30:15.819857+00:00"
+      "fetchedAt": "2026-12-19T22:29:23.239093+00:00"
     },
     "IT-South": {
       "label": "Zona Sud",
@@ -2358,7 +2358,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-19T19:30:17.282017+00:00"
+      "fetchedAt": "2026-12-19T22:29:23.705826+00:00"
     },
     "IT-Calabria": {
       "label": "Zona Calabria",
@@ -2947,7 +2947,7 @@
         "unit": "EUR / MWh",
         "deprecated": false
       },
-      "fetchedAt": "2026-12-19T15:56:10.353967+00:00"
+      "fetchedAt": "2026-12-19T22:29:24.038137+00:00"
     },
     "IT-Sicily": {
       "label": "Zona Sicilia",
