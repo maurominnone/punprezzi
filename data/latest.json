@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T01:44:08.324006+00:00",
+  "generatedAt": "2026-12-29T08:54:39.135968+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-South: HTTP Error 429: Too Many Requests; IT-Sicily: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
+  "lastError": "IT-North: The read operation timed out; IT-Centre-North: The read operation timed out; IT-Centre-South: <urlopen error [Errno 101] Network is unreachable>; IT-South: <urlopen error _ssl.c:994: The handshake operation timed out>; IT-Calabria: <urlopen error _ssl.c:994: The handshake operation timed out>; IT-Sicily: <urlopen error [Errno 101] Network is unreachable>; IT-Sardinia: <urlopen error _ssl.c:994: The handshake operation timed out>",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
