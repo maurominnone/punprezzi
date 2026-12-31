@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T22:58:45.365332+00:00",
+  "generatedAt": "2026-12-31T03:31:16.833791+00:00",
   "source": "Energy-Charts",
   "stale": true,
-  "lastError": "IT-North: The read operation timed out; IT-Centre-North: The read operation timed out; IT-Centre-South: The read operation timed out; IT-South: The read operation timed out; IT-Calabria: HTTP Error 502: Bad Gateway; IT-Sardinia: HTTP Error 503: Service Unavailable",
+  "lastError": "IT-North: The read operation timed out; IT-Centre-North: The read operation timed out; IT-Centre-South: HTTP Error 429: Too Many Requests; IT-South: HTTP Error 429: Too Many Requests; IT-Calabria: HTTP Error 429: Too Many Requests; IT-Sicily: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
   "zones": {
     "IT-North": {
       "label": "Zona Nord",
