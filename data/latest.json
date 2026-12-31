@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:31:16.833791+00:00",
+  "generatedAt": "2026-12-31T11:29:37.744496+00:00",
   "source": "Energy-Charts",
   "stale": true,
   "lastError": "IT-North: The read operation timed out; IT-Centre-North: The read operation timed out; IT-Centre-South: HTTP Error 429: Too Many Requests; IT-South: HTTP Error 429: Too Many Requests; IT-Calabria: HTTP Error 429: Too Many Requests; IT-Sicily: HTTP Error 429: Too Many Requests; IT-Sardinia: HTTP Error 429: Too Many Requests",
